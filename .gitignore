@@ -1,0 +1,20 @@
+# Python
+__pycache__
+
+
+# Virtual Environment
+venv
+ENV
+
+# Project specific
+invoice
+specyfication
+
+# IDE
+.vscode
+.idea
+
+# PyInstaller
+MHP_Laufmeter_Calculator.spec
+dist
+build
